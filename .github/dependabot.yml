@@ -28,4 +28,4 @@ updates:
     versioning-strategy: increase-if-necessary
     ignore:
       - dependency-name: "codeception/module-yii2"
-        update-types: [ "version-update:semver-major" ]
+        versions: [ ">=2.0.0" ]
