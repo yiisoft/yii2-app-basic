@@ -27,5 +27,5 @@ updates:
           - "*"
     versioning-strategy: increase-if-necessary
     ignore:
-      - dependency-name: "phpunit/phpunit"
+      - dependency-name: "codeception/module-yii2"
         update-types: [ "version-update:semver-major" ]
